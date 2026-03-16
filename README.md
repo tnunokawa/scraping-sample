@@ -87,7 +87,7 @@ pip install -r requirements.txt
 
 ```
 
-python src/scraper.py
+sh run.sh
 
 ```
 
@@ -105,9 +105,9 @@ output/books.csv
 
 ```
 
-title,price,availability,rating,product_url,category
-A Light in the Attic,£51.77,In stock,3,[https://books.toscrape.com/catalogue/...,Poetry](https://books.toscrape.com/catalogue/...,Poetry)
-Tipping the Velvet,£53.74,In stock,1,[https://books.toscrape.com/catalogue/...,Historical](https://books.toscrape.com/catalogue/...,Historical) Fiction
+タイトル,価格,在庫状況,評価,商品URL,カテゴリ
+A Light in the Attic,£51.77,In stock (22 available),3,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,Poetry
+Tipping the Velvet,£53.74,In stock (20 available),1,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Historical Fiction
 
 ```
 
@@ -128,5 +128,4 @@ Tipping the Velvet,£53.74,In stock,1,[https://books.toscrape.com/catalogue/...,
 - SeleniumによるJSサイト対応
 
 なども可能です。
-```
 
